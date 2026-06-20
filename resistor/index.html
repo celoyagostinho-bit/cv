@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistor</title>
+    <link href="../Icones/Eloy.jpg" rel="Eloy Agostinho Come">
+    <link rel="stylesheet" href="../CSS/index.css">
+
+
+</head>
+
+<body>
+
+
+
+    <header>
+        <nav class="nav-horizontal">
+            <div class="nav-brand">
+                <lu class="nav-menu">
+                    <li><a class="IG" href="../index.html"><img src="../Icones/Eloy Agostinho Come.jpg" alt="Foto"></a>
+                    </li>
+                    <span>Eloy Agostinho Come</span>
+                </lu>
+            </div>
+            <ul class="nav-menu">
+
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#foot">Contactos</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <h1> Resistor
+    </h1>
+    <h3>O conceito de resistência elétrica</h3>
+    <p>
+        A resistência elétrica é a <strong>capacidade de um corpo de se opor a passagem dos
+            elétrons</strong>, ou seja, quanto maior for a resistência do material, maior vai ser a dificuldade
+        dos
+        elétrons em fluir por este condutor (<strong>resistividade</strong> elétrica é a resistência específica
+        de cada
+        material, fique atento para não confundir).
+    </p>
+    <p>
+        A unidade de medida da Resistência elétrica é <strong>Ohm [Ω]</strong>, em
+        homenagem ao grande físico alemão George Simon Ohm. Pela lei de Ohm a formula da Resistência é:
+        <strong><i>R:V/I</i></strong>
+        (tensão elétrica ÷ corrente elétrica)</p1>
+    <figure><img src="https://i.pinimg.com/236x/ca/3c/b4/ca3cb49388066ce14e9acee02dcac84a.jpg?nii=t" alt="Lei de ohm">
+    </figure>
+    <h3>Qual a função dos resistores na eletrônica?</h3>
+    <p>
+        Resistores são, nada mais nada menos, do que <strong>resistências elétricas.</strong>
+        Resistor é um componente passivo quem serve para dificultar a passagem da corrente elétrica, <strong>têm como
+            função principal se opor ao fluxo
+            ordenado dos elétrons em um condutor</strong>, ou seja, ele limita a passagem de
+        eletricidade oferecendo uma resistência ao fluxo da corrente elétrica. Essa
+        oposição resulta em um dos efeitos mais importantes da eletricidade, que
+        transforma a energia elétrica em energia térmica, denominado de <strong>Efeito Joule.</strong>
+    </p>
+    <p>
+    <h3>Como são construídos os resistores?</h3>
+    </p>
+    <p>
+        A composição física dos resistores precisa atender algumas condições de
+        trabalho das quais são expostos, como por exemplo: trabalhar em <strong>altas
+            temperaturas</strong> e resistir a esse calor <strong>sem alterar sua estrutura
+            físico-química</strong>, ou
+        até mesmo resistência mecânica e robustez. Um dos resistores mais comuns, e que
+        por sinal é o modelo que mais vamos trabalhar no curso, tem o seguinte modelo de
+        construção:
+    </p>
+    <figure><img
+            src="https://tse2.mm.bing.net/th/id/OIP.V-UXcAqfFJ3VmnBZLKZ9MwHaDy?pid=ImgDet&w=474&h=242&rs=1&o=7&rm=3"
+            alt="Composição interna de um resistor fixo">
+    </figure>
+    <h3>Como classificamos os tipos de resistores?</h3>
+    <p>
+        Os resistores podem ser classificados de várias maneiras, para facilitar na
+        prática nesse curso vamos separá-los em três grandes grupos, sendo eles:
+    </p>
+    <p>
+        → <strong>Resistores fixos:</strong> como o próprio nome já diz, eles possuem um <strong>valor de
+            resistência fixo</strong> e são encontrados em grande
+        quantidade nos mais diversos circuitos eletrônicos e
+        eletroeletrônicos em nosso dia-a-dia. Possuem baixo
+        custo e são facilmente identificados, através de um
+        <strong>código de cores</strong> que veremos adiante nesse módulo.
+    </p>
+    <figure><img src="https://5.imimg.com/data5/SELLER/Default/2022/11/II/IR/XM/37744692/flow-inductor-500x500.jpeg"
+            alt="Resistencia fixa"></figure>
+    <p>
+        → Resistores variáveis: esse tipo de resistor possui uma resistência variável,
+        essa variação é dada através da <strong>interação humana.</strong> Eles podem ser ligados de duas formas
+        diferentes em um circuito, como <strong>potenciômetro</strong> (regula a tensão) e como
+        <strong>reostato</strong> (regula a corrente). São componentes importantes para variar luminosidade,
+        temperatura
+        etc.
+        velocidade, luminosidade, temperatura etc.
+    </p>
+    <figure><img src="https://tse2.mm.bing.net/th/id/OIP.THHvVujjoncmdJ_BcrIiWgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Resistor variavel, ponteciometro, reostato">
+    </figure>
+    <p>
+        <strong>→ Resistores Ajustáveis:</strong> a resistência varia de acordo com os ,<strong>ajustes feitos
+            pelo autor do projeto,</strong> geralmente utilizando do auxílio de ferramentas. Esse
+        modelo de resistor é usado para calibrar, ajustar e determinar um valor de resistência que fará com que
+        circuitos eletrônicos
+        funcionem conforme o esperado, não necessitando de
+        mudança constante. Um exemplo clássico de resistor ajustável é o <strong>trimpot</strong>.
+    </p>
+    <figure style="width: 20%;"><img src="https://m.media-amazon.com/images/I/61TdEYmwqTL._AC_SL1500_.jpg"
+            alt="Resistor ajustavel, trimpop"></figure>
+    <p>
+        Na placa eletrônica abaixo, que tem como aplicação o controle automatizado
+        de portões, é possível verificar que existem inúmeros trimpots para ajustes no
+        funcionamento do portão, na PCB eles são chamados de <strong>“PAUSA”, “TORQUE” e
+            “RAMPA”.</strong> Vale a pena ressaltar que, uma vez ajustados estes trimpots, dificilmente
+    </p>
+    <figure> ,<img src="https://tse1.mm.bing.net/th/id/OIP.opOSEijamtP4wHvdQnRHfwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Placa portão elétrico"></figure>
+    <p>
+    <h3>Conhecendo a simbologia dos resistores</h3>
+    </p>
+    <p>
+        Os resistores <strong>possuem duas simbologias</strong> oficiais, que facilmente são
+        encontradas em diagramas e circuitos eletrônicos. Uma regida pela norma <span
+            style="font-style: italic;"><strong>IEEE</strong></span> e
+        a outra pela <span style="font-style:italic;"><strong>IEC</strong></span>, como mostra a figura abaixo:
+    </p>
+    <figure><img
+            src="https://static.wixstatic.com/media/b0e50c_b824da2a18b542c68246700fca81d5b1~mv2.jpg/v1/fill/w_786,h_318,al_c,q_80,enc_auto/b0e50c_b824da2a18b542c68246700fca81d5b1~mv2.jpg"
+            alt="Simbologias normalizadas dos resistores">
+    </figure>
+    <p>
+        Neste caso, agora que você conhece as duas simbologias normalizadas, uma
+        com origem europeia (IEC) e outra com padrões americanos (IEEE), cabe a você
+        escolher um padrão e desenhar seus circuitos eletrônicos, mas vale ressaltar que
+        <strong>não se deve misturar os padrões</strong> em um mesmo circuito.
+    </p>
+    <h3>O código de cores dos resistores </h3>
+    <p>
+        Para representar os diferentes valores de resistência oferecidos
+        comercialmente, os <strong>resistores eletrônicos do tipo PTH</strong> (terminal inserido no furo),
+        seguem um <strong>código de cores</strong> para identificação. Esse código de cores contempla
+        todos os valores disponíveis para os <strong>resistores eletrônicos de 4 e de 5 faixas</strong>, que
+        são os mais utilizados. Confira o procedimento de identificação através do código
+        de cores:
+    </p>
+    <h3>Tabela do código de cores dos resistores de 4 faixas </h3>
+    <figure style="width: 35%;"><img src="https://i.pinimg.com/originals/60/be/50/60be50d49ffa9d83ade7ef67e6ddfe16.png"
+            alt="Tabela de codigo de cores  para resistor">
+    </figure>
+    <p>
+        Tomando o resistor acima como exemplo podemos dizer que sua resistência
+        é definida da seguinte maneira:
+    </p>
+    <figure><img src="https://static-blog.render.com.br/wp-content/uploads/2014/06/Resistores-02.png"
+            alt="calculo de resistencia"></figure>
+    <p>
+        Em seguida aplica-se o fator de multiplicação:
+        Marrom: 10x, logo, se obtém o valor da resistência por: 𝟑𝟑∙𝟏𝟎=𝟑𝟑𝟎 Ω
+    </p>
+    <h3>Tabela do código de cores dos resistores de 5 faixas </h3>
+    <p>
+        Para ler os valores ôhmicos dos resistores de 5 faixas, basta seguir o modo
+        anterior e acrescentar a terceira faixa nos algarismos somados e depois multiplicar
+        pelo fator de multiplicação normalmente.
+    </p>
+    <figure style="width: 35%;"><img
+            src="https://th.bing.com/th/id/R.db20823597da5f34ab945a9091eb9a4d?rik=WuN80S9DGf3%2fYA&riu=http%3a%2f%2f3.bp.blogspot.com%2f-JvvfPuEJ3kY%2fULmASS_3bqI%2fAAAAAAAAABE%2fILFPPr4vxT8%2fs1600%2fResistor%2bde%2b5%2bFaixas.png&ehk=%2ftX%2bMXSg0YJRtcTR6lQoYGm%2bz1KOSHMTR7jGFOr7pFk%3d&risl=&pid=ImgRaw&r=0"
+            alt="Tabela de cores para 5 faixas"></figure>
+    <p>
+        Padronização “E séries”
+    </p>
+    <p>
+        Por motivos de padronização internacional, os resistores <strong>não são
+            encontrados em valores aleatórios,</strong> eles são classificados segundo um sistema
+        estabelecido pela norma <strong>IEC 60063</strong>:1963. Cada série está relacionada com a
+        <strong>tolerância</strong> de variação na resistência em ohms, que é dada em %. Um número de
+        “Décadas” é definido para cada série, isto é, as <strong>iniciais do resistor</strong> em específico.
+        Observe a tabela a seguir:
+    </p>
+    <figure><img
+            src="https://th.bing.com/th/id/R.98cec80f74d6f99760263e4e4f15d0a7?rik=7vV7%2bR43j1fUFA&riu=http%3a%2f%2fwww.dnatechindia.com%2fimages%2fstories%2fBasic_Electronics%2fResistor_Colour_Code%2fTolerance_and_E-series_Table.png&ehk=QSM0SbyrAtFlNQiSR0DakBpmtnkx9459JWR%2bTKsk2HU%3d&risl=&pid=ImgRaw&r=0"
+            alt="Padronização E séries"></figure>
+    <h3>Classe E6</h3>
+    <p>
+        Conforme a tabela anterior se pode notar que a série E6 possui apenas <strong>6
+            décadas disponíveis</strong> para <strong>formar os valores dos resistores.</strong> Por exemplo:
+        [10, 15,
+        22, 33, 47, 68], e a tolerância padrão para esta série é de <strong>+-20%</strong> em relação ao valor
+        nominal da resistência. Nesta classe, os resistores possuem 3 faixas, sendo às duas
+        primeiras os algarismos e a terceira o fator multiplicativo, portanto, <strong>não possui a
+            faixa (4ª Faixa) da tolerância.</strong>
+    </p>
+    <h3>Exemplo de resistores que atendem a <strong>classe E6:</strong> </h3>
+    <figure style="width: 35%;"><img
+            src="https://viverdeeletrica.com/wp-content/uploads/2022/07/tabela-de-cores-para-resistores.jpg"
+            alt="Exemplos de resistores classe E6">
+    </figure>
+    <p>
+        O resistor ao lado, de 5K600 Ω, <strong>ão atende</strong> a classe
+        E6, pois a sua década inicial, prefixo 56, não está
+        padronizado neste tipo de resistor.
+    </p>
+    <figure><img src=" ImagemResistor/Resistor inexistente .jpeg" alt=" Resistor inexistente"></figure>
+    <h3>Classe E12</h3>
+    <p>
+        A classe E12 tem como caraterística as tolerâncias dos resistores sempre em
+        um valor de <strong>+- 10%.</strong> Essa tolerância é representada pela cor <strong>prata</strong> após
+        a faixa
+        do
+        fator multiplicativo, logo os resistores a partir desta classe passam a ter <strong>4 faixas.</strong> A
+        classe E12 possui <strong>décadas disponíveis</strong> para formar o valor do resistor.
+    </p>
+    <figure><img src="https://www.daakyetech.com/wp-1/wp-content/uploads/2019/05/E12-resistor-series.png"
+            alt="resistor Série E12"></figure>
+    <p>
+        Veja alguns exemplos de resistores da <strong>classe E12:</strong>
+    </p>
+    <figure><img src="https://i.pinimg.com/originals/cc/ef/8f/ccef8f6ab8f503fdb88426119db12ba4.jpg"
+            alt="Exemplos de resistores classe E12">
+    </figure>
+    <p>
+        Esses valores podem ser conferidos na <strong>Tabela 1 (código de cores).</strong>
+    </p>
+    <h3>Classe E24</h3>
+    <p>
+        Com a série E24, as tolerâncias dos resistores passam a ter um valor <strong>+- 5%,</strong>
+        que por sua vez é representada pela faixa de cor <strong>dourado.</strong> Os resistores desta
+        classe também possuem <strong>4 faixas.</strong>
+    </p>
+    <p>
+        A classe E24 possui <strong>24 décadas disponíveis</strong> para formar o valor do resistor,
+        a imagem abaixo mostra as opções disponíveis para este tipo de classe de resistor.
+        Esta classe possui 12 décadas a mais que a classe E12, têm-se então décadas como:
+        75, 43, 36, 91 das quais não estavam disponíveis nos sistemas anteriores.
+    </p>
+    <p>
+        Confira a tabela que representa essa classe:
+    </p>
+    <figure><img
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyl1_SdWulk3S-jrOqu64M3Ige-gnQzYvMFliR-N4OPDN9cnVUZlb_ykQSSOvN_UyO8USFjFzZselTFe-XTM4AN7TDeTC8UHs3qv37hhup9gOt4ltXsVydoDFnAlvf5gLeO3sftdvPpM-Ju-0swmHZ0f0jsW-gk19SyFTOzLPyz8Cd1Vc4C8jK3NM8W7o/s425/Tabela%20E24.PNG"
+            alt="Resistencia Série E24"></figure>
+    <p>
+        Veja alguns exemplos de resistores da <strong>classe E24:</strong>
+    </p>
+    <figure style="width: 30%;"><img
+            src="https://portuguese.uchidg.com/photo/pl2072934-high_resistance_e24_510_ohm_carbon_film_1_watt_resistor_non_inductive_resistor.jpg"
+            alt="Exemplos de resistores classe E24">
+    </figure>
+    <h3>Classes E48 e E96</h3>
+    <p>
+        Os resistores da <strong>classe E24</strong> são os mais utilizados no mundo da
+        eletroeletrônica, isso devido ao seu baixo custo, inúmeras possibilidades de
+        décadas e também por atender as necessidades da maioria dos circuitos
+        eletrônicos existentes. Mas quando se tem a necessidade de uma precisão refinada
+        e de alta fidelidade em relação ao valor ôhmico do resistor, aparecem as <strong>classes
+            E48,</strong> onde os resistores terão 2% de tolerância, e <strong>E96,</strong> onde os resistores
+        terão 1%
+        de tolerância.
+    </p>
+    <p>
+        Esses resistores são muito usados em circuitos eletrônicos que devem ler
+        sensores de <strong>alta precisão.</strong> Predominante na área de instrumentação e medição de
+        grandezas elétricas, acoplamento de sinais de transdutores, essas classes atendem
+        os critérios de projeto.
+    </p>
+    <p>
+        A cor da faixa da tolerância na classe E48 é <span style="color:brown;">vermelha</span>
+        e na classe E96, a faixa
+        tem cor marrom, ambas estando após a faixa do fator multiplicativo. Os resistores
+        destas classes possuem 5 faixas, às três primeiras sendo os três dígitos inicias do
+        valor ôhmico, a quarta faixa será o fator multiplicativo, e a quinta faixa, marrom (1%)
+        ou vermelha(2%), será a da tolerância.
+    </p>
+    <p>
+        A classe <strong> E48 possui 48 opções</strong> de inicias disponíveis para formar o valor do
+        resistor, e a <strong> E96, por consequência, 96 opções.</strong>
+    </p>
+    <figure><img src="https://riedon.com/blog/wp-content/uploads/2016/07/E96-resistor-values.jpg"
+            alt="Resistor Série E96 e Série E48">
+        <img src="https://riedon.com/blog/wp-content/uploads/2016/07/E48-resistor-values.jpg" alt="">
+    </figure>
+    <p>
+        Esses valores podem ser conferidos na tabela 6 (código de cores) específica
+        para <strong>resistores de 5 faixas.</strong>
+    </p>
+    <h3>Resistores de 3 e 6 faixas? Pode isso? </h3>
+    <p>
+        Além dos famosos resistores de 4 faixas, que são os mais usuais, temos ainda
+        disponível para uso os resistores de 3, 5 faixas e até mesmo os de 6 faixas. Mas qual
+        é a diferença entre eles? Como decifrar seu código de cores?
+    </p>
+    <p>
+        Isso é bem simples pois, de forma análoga, associamos a quantidade de faixas
+        com as informações de projeto ali contidas. Veja o que representa cada faixa
+        existente:
+    </p>
+    <h3>Resistor de 3 faixas:</h3>
+    <p>
+        A faixa “faltante” no modelo de 3 faixas
+        significa que a tolerância é definida como
+        20% +/-. Então agora você já sabe, viu um
+        resistor com apenas 3 faixas, segue o modelo
+        de leitura de resistência igual ao de 4 faixas, no entanto, sabendo que a variação da
+        sua resistência é de 20% para mais ou para menos.
+    </p>
+    <figure> <img src="https://www.mundodaeletrica.com.br/y/766/3-faixas.jpg" alt="codigo para Resistor de 3 faixas">
+    </figure>
+    <h3>Resistor de 5 faixas:</h3>
+    <p>
+        São os resistores de precisão e podem ser lidos usando a tabela abaixo:
+    </p>
+    <figure><img src="https://www.mundodaeletrica.com.br/y/766/5-faixas.jpg"
+            alt="Tabela código de cores resistores 5 faixas">
+        <h3>Resistores de 6 faixas:</h3>
+        <p>
+            Esse modelo de resistor segue as mesmas especificações dos resistores de 5
+            faixas, mas adicionando a 6ª faixa, que por sua vez representa o coeficiente de
+            temperatura em PPM/°C. Mas afinal, o que é isso? Como entender esse coeficiente
+            e o que ele representa? Vejamos:
+        </p>
+        <h3>→ O que é PPM/°C? </h3>
+        <p>
+            Os resistores têm sua tolerância de resistência, normalmente,
+            classificada em porcentagem [%]. Mas o que pouca gente sabe, é que ainda
+            há outra maneira de classificar essa tolerância, o PPM, partes por milhão. Esta
+            é uma especificação que indica quantas partes um componente pode variar
+            por milhão de unidades, nesse caso o grau celsius [°C].
+        </p>
+        <h3>→ Como ler a tolerância em PPM/°C? </h3>
+        <p>
+            Digamos que temos um resistor de 1MΩ.
+        </p>
+        <p>
+            Um resistor de 1MΩ é um resistor que possui um código de cor marrom
+            preto-verde. Tem um valor nominal de 1.000.000Ω. Agora, digamos que esse
+            resistor tenha uma especificação de partes por milhão de 5000 PPM. Isso
+            significa que, para cada 1.000.000 ohms de resistência que esse resistor
+            possui, a resistência pode variar até 5.000 ohms. Isso significa que esse 1 MΩ
+            pode ter uma resistência de 5000 ohms abaixo ou acima de 1.000.000 ohms, o
+            que significa que sua resistência pode ser tão baixa quanto 995.000Ω ou tão
+            alta quanto 1.005.000Ω, ou em algum lugar intermediário. Simples, não é?
+            Veja a tabela:
+        </p>
+        <figure><img src="https://www.mundodaeletrica.com.br/y/766/6-Faixas1.jpg" alt=" Tabela resistores de 6 faixas">
+        </figure>
+        <p>
+            <strong>1ª Faixa:</strong> Amarelo = 4
+        </p>
+        <p>
+            <strong>2ª Faixa:</strong> Verde = 5
+        </p>
+        <p>
+            <strong>3ª Faixa:</strong> Cinza = 8
+        </p>
+        <p>
+            <srong>4ª Faixa Multiplicadora:</strong> Prata = x 0,01
+        </p>
+        <p>
+            <strong>Valor obtido:</strong> 4,58 Ω
+        </p>
+        <p>
+            <strong>5ª Faixa Tolerância:</strong> Marrom = ± 1% = 0,0458 Ω
+        </p>
+        <p>
+            Por definição, sabemos que o resistor pode variar de 4,53 Ω a 4,63 Ω de
+            acordo com a tolerância.
+        </p>
+        <p>
+            <strong>6ª Faixa Coeficiente de temperatura:</strong> Vermelho = 50 PPM/°C
+        </p>
+
+
+
+
+
+        <fieldset id="calculadora">
+            <legend>Calculadora lei de Ohm</legend>
+            <! <h6>
+
+                <label>Escolhe o que queres calcular:</label>
+                <select id="calcular" onchange="atualizarLabels()">
+                    <option value="V">Tensão (V)</option>
+                    <option value="I">Corrente (I)</option>
+                    <option value="R">Resistência (R)</option>
+                    <option value="Pi">Potência com corrente(P)</option>
+                    <option value="Pt">Potência com tensão(P)</option>
+                </select>
+                <label id="label1">Corrente (I):</label>
+                <input type="number" id="valor1" placeholder="Ex: 2">
+                <label id="label2">Resistência (R):</label>
+                <input type="number" id="valor2" placeholder="Ex: 5">
+                <button onclick="calcular()">Calcular</button>
+                <h5 id="resultado">Resultado:</h5>
+                <p id="detalhe"></p>
+        </fieldset>
+
+        <p class="agradecer">
+            Muito Obrigado
+        </p>
+
+
+        <p class="fecho">
+            Inovação, Tecnologia e Eletrônica
+        </p>
+        <footer id="foot">
+            <div class="footer-links">
+                <a href="https://wa.me/849231525" class="footer-link" target="_blank">
+                    <img class="footer-img"
+                        src="https://wallpapers.com/images/hd/whats-app-logo-icon-green-background-gqlmss4910yp6h34.png"
+                        alt="WhatsApp">
+
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61586937477414" target="_blank" class=" footer-link">
+                    <img class="footer-img"
+                        src="../Icones/facebook.jpg"
+                        alt="Facebook">
+
+                </a>
+                <a href="sms:+258849231525?body=Ola%20Eloy%20Come,%20puxei%20o%20teu%20site.%20Podemos%20conversar%20?"
+                    class="footer-link">
+                    <img class="footer-img" src="https://img.freepik.com/premium-vector/mobile_1031082-2271.jpg"
+                        alt="Chat">
+
+                </a>
+                <a href="tel:+258849231525" class="footer-link">
+                    <img class="footer-img"
+                        src="https://static.vecteezy.com/system/resources/previews/027/690/750/non_2x/phone-icon-design-vector.jpg"
+                        alt="Telefone">
+
+                </a>
+                <a href="mailto:celoyagostinho@gmail.com" class="footer-link">
+                    <img class="footer-img"
+                        src="https://static.vecteezy.com/system/resources/previews/021/514/701/non_2x/google-gmail-logo-symbol-design-illustration-with-black-background-free-vector.jpg"
+                        alt="Gmail">
+
+                </a>
+            </div>
+            <p class="footer-copyright">
+                &copy; 2026 Todos os direitos reservados.
+            </p>
+        </footer>
+
+
+
+        <script>
+
+            function atualizarLabels() {
+                let tipo = document.getElementById('calcular').value;
+                let l1 = document.getElementById('label1');
+                let l2 = document.getElementById('label2');
+                if (tipo === 'V') {
+                    l1.innerText = 'Corrente (I):';
+                    l2.innerText = 'Resistência (R):';
+                } else if (tipo === 'I') {
+                    l1.innerText = 'Tensão (V):';
+                    l2.innerText = 'Resistência (R):';
+                } else if (tipo === 'R') {
+                    l1.innerText = 'Tensão (V):';
+                    l2.innerText = 'Corrente (I):';
+                } else if (tipo === 'Pi') {
+                    l1.innerText = 'Corrente(I)'
+                    l2.innerText = 'Resistência(R)'
+                } else if (tipo === 'Pt') {
+                    l1.innerText = 'Tensão (V):';
+                    l2.innerText = 'Resistência(R):'
+                }
+            }
+            function calcular() {
+                let tipo = document.getElementById('calcular').value;
+                let v1 = parseFloat(document.getElementById('valor1').value);
+                let v2 = parseFloat(document.getElementById('valor2').value);
+                let res = document.getElementById('resultado');
+                let detalhe = document.getElementById('detalhe');
+                if (isNaN(v1) || isNaN(v2)) {
+                    res.innerText = 'Preenche os dois valores corretamente.';
+                    detalhe.innerText = '';
+                    return;
+                }
+                let resultado = 0;
+                let formula = '';
+                if (tipo === 'V') {
+                    resultado = v1 * v2;
+                    formula = `V = I × R = `;
+                } else if (tipo === 'I') {
+                    resultado = v1 / v2;
+                    formula = `I = V ÷ R = `;
+                } else if (tipo === 'R') {
+                    resultado = v1 / v2;
+                    formula = 'R = V ÷ I = ';
+                } else if (tipo === 'Pi') {
+                    resultado = v1 ** 2 * v2;
+                    formula = 'P = R × I^2 = ';
+                } else if (tipo === 'Pt') {
+                    resultado = v1 ** 2 / v2;
+                    formula = 'P= V^2 ÷ R =';
+                }
+
+                let unidade = tipo === 'V' ? 'v' : tipo === 'I' ? 'A' : tipo === 'R' ? 'Ω' : tipo === 'Pi' ? 'W' : tipo === 'Pt' ? 'W' :
+                    res.innerText = 'Resultado = resultado.toFixed(2) {unidade}';
+                detalhe.innerText = formula + "" + resultado + "" + unidade;
+            }
+
+            atualizarLabels(); // inicializa os rótulos corretamente
+
+        </script>
+
+
+
+</body>
+
+</html>       

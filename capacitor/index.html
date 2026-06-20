@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitor</title>
+    <link href="ImagensCapacitor/Eloy.jpg" rel="Eloy Agostinho Come">
+    <link rel="stylesheet" href="base.css" media="screen">
+    <link rel="stylesheet" href="mobile.css" media="(max-width: 480px)">
+    <link rel="stylesheet" href="../CSS/index.css">
+
+
+</head>
+
+<body>
+    <header>
+        <nav class="nav-horizontal">
+            <div class="nav-brand">
+                <lu class="nav-menu">
+                    <li><a class="IG" href="../index.html"><img src="../Icones/Eloy Agostinho Come.jpg"
+                                alt="Eloy Agostinho Come"></a></li>
+                    <span>Eloy Agostinho Come</span>
+                </lu>
+            </div>
+            <ul class="nav-menu">
+
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#foot">Contactos</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Capacitor</h1>
+        <p>
+            O capacitor é um componente que serve para <strong>armazenar cargas elétricas</strong> em forma de um campo
+            elétrico, desacoplar ruídos nas entradas e saídas de um determinado circuito e muito mais.
+        </p>
+
+        <h3>Simbologia, classificação e unidade de medida</h3>
+        <p>
+            As simbologias dos capacitores já dizem muito sobre o modelo do componente que está sendo empregado. São
+            classificados em dois grandes grupos: os <span class="destaque-polarizado">polarizados</span> e os <span
+                class="destaque-polarizado">não polarizados.</span>
+        </p>
+        <p>
+            <strong>Exemplos de capacitores não polarizados:</strong> capacitores cerâmicos ou de poliéster.
+        </p>
+        <p>
+            <strong>Exemplos de capacitores polarizados:</strong> os <strong>capacitores eletrolíticos</strong>. Estes
+            armazenam grandes quantidades de cargas elétricas e, por essa característica, são aplicados em filtros de
+            fontes de alimentação e sistemas de amplificação de áudio.
+        </p>
+
+        <h3>Símbolo de capacitores</h3>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3H34IFuXudlyUFScmjYsiCyfyasMtbW-thg&s"
+                alt="Simbologia técnica de capacitores no diagrama elétrico">
+        </figure>
+
+        <h3>Unidade de medida no SI de um capacitor</h3>
+        <p>
+            A unidade de medida dos capacitores é dada em <strong>Farad [F]</strong>, em homenagem a Michael Faraday.
+            Geralmente, os capacitores são aplicados em submúltiplos da unidade base (<em>Ex: microfarad [µF], nanofarad
+                [nF] e picofarad [pF]</em>).
+        </p>
+
+        <h3>Capacitância</h3>
+        <p>
+            Capacitância é a <strong>capacidade de armazenamento de carga de um capacitor.</strong> Uma relação de
+            proporcionalidade direta entre a carga acumulada e a diferença de potencial aplicada em seus terminais.
+        </p>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO7m_4DZCqHDod26XygEfQAQl5dskSy6FRdQ&s"
+                alt="Fórmula matemática da capacitância: C = Q / V">
+        </figure>
+
+        <h3>Construção física e Funcionamento do capacitor eletrolítico</h3>
+        <p>
+            Um capacitor eletrolítico, basicamente, é formado por <strong>duas placas</strong> de um determinado
+            material condutor, chamadas de <em>armaduras</em>. As armaduras são <strong>isoladas</strong> eletricamente
+            entre si, separadas por um material químico isolante conhecido como <strong>dielétrico.</strong>
+        </p>
+        <figure style="width: 80%;">
+            <img src="https://www.mundodaeletrica.com.br/y/1060/capacitores-interna.jpg"
+                alt="Estrutura interna em camadas de um capacitor eletrolítico">
+        </figure>
+        <p>
+            O material que compõe as armaduras é eletricamente neutro em seu estado natural. Quando conectamos o
+            capacitor a uma fonte de Corrente Contínua (C.C.), surge então uma diferença de potencial elétrico entre as
+            armaduras. Devido à atração e repulsão, os elétrons organizam-se em uma das armaduras (polo negativo) e os
+            prótons na outra (polo positivo).
+        </p>
+
+        <h3>Capacitor cerâmico</h3>
+        <h5>Aplicação de capacitores cerâmicos</h5>
+        <p>
+            O capacitor cerâmico é amplamente aplicado em sistemas desacopladores de ruído de alta frequência. Esse
+            modelo possui uma capacitância tipicamente baixa e velocidade de resposta rápida.
+        </p>
+        <figure style="width: 60%;">
+            <img src="https://www.globalwellpcba.com/wp-content/uploads/2026/01/Internal-structure-of-a-Ceramic-Capacitor-with-labels.webp"
+                alt="Exemplo físico de capacitores cerâmicos de disco">
+        </figure>
+
+        <h4>Leitura dos capacitores cerâmicos de disco</h4>
+        <p>
+            A leitura dos capacitores cerâmicos de disco é de extrema importância na manutenção e substituição de
+            componentes em placas de circuito impresso (PCB), permitindo identificar o valor correto mesmo sem o esquema
+            elétrico original em mãos.
+        </p>
+        <figure style="width: 70%;">
+            <img src="https://www.robocore.net/upload/tutoriais/262_img_6_H.png"
+                alt="Exemplo prático de leitura de código em capacitor de disco">
+        </figure>
+
+
+        <h3>Leitura dos capacitores de poliéster</h3>
+        <p>
+            Os valores de referência são indicados com um número de três dígitos seguido por uma letra de tolerância. Os
+            dois primeiros dígitos indicam a base numérica inicial, enquanto o terceiro dígito representa o
+            multiplicador (número de zeros que devem ser adicionados). O resultado obtido por este código padrão é
+            sempre calculado em <strong>picofarad [pF].</strong>
+        </p>
+
+        <h4>Exemplo de codificações estruturadas:</h4>
+        <figure>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirXEpqLugxqi7c7wONkhMu3jxCiSxKClrfWLTQAOKfGHBgkR9LT59H1JzyDji8q9lF86HYKnH4F9aVf6M4j20XvjLJEBeD6vxBb8DoZJb-_mw9g5qRYQ2kIDhwsyKnKwvrvBqcEfKFgTwVHmw-SRB-QdqBO10Uu3xSXYrRQnHVX0DdI_UnKYqfO-QoBjU0/s640/Capacitores-Leitura.webp"
+                alt="Conjunto de capacitores com diferentes marcações de código">
+        </figure>
+
+        <ul class="lista-capacitores">
+            <li><strong>Capacitor 1:</strong> Código 104 ➔ Indica apenas a sua capacitância base (10 × 10^4 pF = 100
+                nF).</li>
+            <li><strong>Capacitor 2:</strong> Código 104 a 400V ➔ Indica o valor nominal de capacitância e a sua tensão
+                máxima
+                de isolamento de 400 V.</li>
+            <li><strong>Capacitor 3:</strong> Código 104J 250V ➔ Indica a capacitância, letra J para a classe de
+                tolerância
+                (±5%) e 250 V de trabalho estável.</li>
+            <li><strong>Capacitor 4:</strong> Código 2A 104J ➔ O prefixo 2A codifica a tensão máxima pelo padrão
+                industrial EIA,
+                seguido de valor e tolerância.</li>
+        </ul>
+
+
+        <h3>Carga e descarga de um capacitor</h3>
+        <p>
+            Ao conectar o componente a uma fonte, cria-se uma determinada <strong>tensão entre as armaduras.</strong>
+            Quando o fluxo elétrico cessa, dizemos que o <strong>capacitor está totalmente carregado</strong>, pois ele
+            retém essa diferença de potencial mesmo se for desconectado fisicamente da fonte de energia do circuito.
+        </p>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTorrKpQ0EzKm_Fd8DZGVw69zaEzXumO-bWw&s"
+                alt="Diagrama de retenção de cargas elétricas no dielétrico do capacitor">
+        </figure>
+        <p>
+            Quando os terminais deste capacitor carregado são acoplados a uma carga (como um resistor ou LED), ele passa
+            a atuar temporariamente como uma fonte de energia, gerando uma corrente de descarga até que as armaduras
+            restabeleçam o equilíbrio potencial neutro.
+        </p>
+        <figure>
+            <img src="https://static.planejativo.com/uploads/novas/426fad01c21d749fe8b78b4ddf0a75a7.png"
+                alt="Gráfico de curva de tempo de carga e descarga de um capacitor">
+        </figure>
+
+        <h3>Associação de capacitores</h3>
+        <h4>Associação em série</h4>
+        <p>
+            Na associação em série conectados os capacitores seguidos no mesmo ramo linear. A carga armazenada ($Q$) em
+            todas as armaduras é rigorosamente igual, dividindo-se apenas a queda de tensão do circuito. A fórmula do
+            cálculo equivalente comporta-se de forma inversa à dos resistores:
+        </p>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbkkCpmjbPD0lfWk5DD2Uw-ifPVA3SXpU_aA&s"
+                alt="Fórmula do inverso da soma dos inversos para capacitores em série">
+        </figure>
+        <p>
+            Para simplificação rápida de dois componentes por etapa, aplica-se o produto pela soma:
+        </p>
+        <figure>
+            <img src="data:image/png;base64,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"
+                alt="Fórmula simplificada produto pela soma de dois capacitores">
+        </figure>
+
+        <h4>Associação de capacitores em paralelo</h4>
+        <p>
+            Quando associados em paralelo, a tensão de trabalho é exatamente igual para todos os ramos, enquanto a
+            capacidade total de armazenamento de carga do bloco é somada diretamente.
+        </p>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5EfQRu_GTN6aVPH5OJJ_QX906a-1na5YvQ&s"
+                alt="Fórmula da soma direta de capacitores em paralelo: Ceq = C1 + C2 + ...">
+        </figure>
+
+        <h4>Associação mista de capacitores</h4>
+        <p>
+            Consiste em analisar circuitos complexos dividindo os blocos que estão em paralelo e os ramos em série,
+            aplicando as regras matemáticas corretas em etapas sucessivas até obter o valor final da malha analisada.
+        </p>
+
+        <!-- --- SEÇÃO CALCULADORA --- -->
+        <fieldset id="calculadora">
+            <legend>Calculadora de Código Cerâmico</legend>
+
+            <label for="valor1">Primeiro dígito:</label>
+            <input type="number" id="valor1" min="0" max="9" placeholder="Ex: 1">
+
+            <label for="valor2">Segundo dígito:</label>
+            <input type="number" id="valor2" min="0" max="9" placeholder="Ex: 0">
+
+            <label for="valor3">Terceiro dígito (Multiplicador):</label>
+            <input type="number" id="valor3" min="0" max="9" placeholder="Ex: 4">
+
+            <label for="tol">Escolha a letra da tolerância:</label>
+            <select id="tol">
+                <option value="S">Sem letra indicada</option>
+                <option value="C">C (±0.25 pF)</option>
+                <option value="D">D (±0.5 pF)</option>
+                <option value="E">E (±1%)</option>
+                <option value="G">G (±2%)</option>
+                <option value="J">J (±5%)</option>
+                <option value="K">K (±10%)</option>
+                <option value="L">L (±15%)</option>
+                <option value="M">M (±20%)</option>
+                <option value="N">N (±30%)</option>
+                <option value="Z">Z (+80%, -20%)</option>
+            </select>
+
+            <div class="btn-container">
+                <button onclick="calcular()">Calcular</button>
+                <button onclick="Resetar()">Limpar</button>
+            </div>
+
+            <h5 id="resultado"></h5>
+        </fieldset>
+
+
+    </div>
+
+
+    <p class="agradecer">Fim</p>
+    <p class="fecho">Aprende, cria, brilha!</p>
+
+    <!-- --- RODAPÉ --- -->
+    <footer id="foot">
+        <div class="footer-links">
+            <a href="https://wa.me/849231525" class="footer-link" target="_blank">
+                <img class="footer-img"
+                    src="https://wallpapers.com/images/hd/whats-app-logo-icon-green-background-gqlmss4910yp6h34.png"
+                    alt="WhatsApp">
+
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61586937477414" target="_blank" class=" footer-link">
+                <img class="footer-img"
+                    src="../Icones/facebook.jpg"
+                    alt="Facebook">
+
+            </a>
+            <a href="sms:+258849231525?body=Ola%20Eloy%20Come,%20puxei%20o%20teu%20site.%20Podemos%20conversar%20?"
+                class="footer-link">
+                <img class="footer-img" src="https://img.freepik.com/premium-vector/mobile_1031082-2271.jpg" alt="Chat">
+
+            </a>
+            <a href="tel:+258849231525" class="footer-link">
+                <img class="footer-img"
+                    src="https://static.vecteezy.com/system/resources/previews/027/690/750/non_2x/phone-icon-design-vector.jpg"
+                    alt="Telefone">
+
+            </a>
+            <a href="mailto:celoyagostinho@gmail.com" class="footer-link">
+                <img class="footer-img"
+                    src="https://static.vecteezy.com/system/resources/previews/021/514/701/non_2x/google-gmail-logo-symbol-design-illustration-with-black-background-free-vector.jpg"
+                    alt="Gmail">
+
+            </a>
+        </div>
+        <p class="footer-copyright">
+            &copy; 2026 Todos os direitos reservados.
+        </p>
+    </footer>
+
+
+
+    <!-- --- PROCESSAMENTO JAVASCRIPT CORRIGIDO --- -->
+    <script>
+        function calcular() {
+            let v1 = document.getElementById('valor1').value;
+            let v2 = document.getElementById('valor2').value;
+            let v3 = document.getElementById('valor3').value;
+            let tol = document.getElementById('tol').value;
+            let resCampo = document.getElementById('resultado');
+
+            if (v1 === "" || v2 === "" || v3 === "") {
+                resCampo.style.color = "#ff4d6d";
+                resCampo.innerText = 'Por favor, introduza os três dígitos do código.';
+                return;
+            }
+
+            let digito1 = parseInt(v1);
+            let digito2 = parseInt(v2);
+            let multiplicador = parseInt(v3);
+
+            let letra = {
+                'S': '', 'C': ' | ±0,25pF', 'D': ' | ±0,5pF', 'E': ' | ±1%',
+                'G': ' | ±2%', 'J': ' | ±5%', 'K': ' | ±10%', 'L': ' | ±15%',
+                'M': ' | ±20%', 'N': ' | ±30%', 'Z': ' | +80% / -20%'
+            };
+
+            // Cálculo matemático da capacitância base em picofarads
+            let pf = (digito1 * 10 + digito2) * Math.pow(10, multiplicador);
+            let exibicao = "";
+
+            if (pf >= 1000000) {
+                let uf = pf / 1000000;
+                exibicao = `${uf.toFixed(3).replace(/\.?0+$/, "")} µF`;
+            } else if (pf >= 1000) {
+                let nf = pf / 1000;
+                exibicao = `${nf.toFixed(3).replace(/\.?0+$/, "")} nF`;
+            } else {
+                exibicao = `${pf} pF`;
+            }
+
+            resCampo.style.color = "#e9d8a6";
+            resCampo.innerText = `Capacitância Nominal = ${exibicao}${letra[tol]}`;
+        }
+
+        function Resetar() {
+            document.getElementById('valor1').value = '';
+            document.getElementById('valor2').value = '';
+            document.getElementById('valor3').value = '';
+            document.getElementById('tol').value = 'S';
+            document.getElementById('resultado').innerText = '';
+        }
+    </script>
+</body>
+
+</html>
